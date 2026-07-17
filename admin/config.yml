@@ -1,0 +1,47 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+locale: "en"
+
+collections:
+  - name: "inventory"
+    label: "Vehicle Inventory"
+    label_singular: "inventory file"
+    files:
+      - file: "data/inventory.json"
+        label: "Vehicles"
+        name: "vehicles"
+        fields:
+          - label: "Vehicle list"
+            name: "vehicles"
+            widget: "list"
+            label_singular: "vehicle"
+            summary: "{{make}} {{model}} ({{year}}) — ${{price}}"
+            fields:
+              - { label: "ID (leave as-is or increment)", name: "id", widget: "string" }
+              - { label: "Make", name: "make", widget: "string" }
+              - { label: "Model", name: "model", widget: "string" }
+              - { label: "Year", name: "year", widget: "number", value_type: "int" }
+              - { label: "Price ($)", name: "price", widget: "number", value_type: "int" }
+              - { label: "Mileage", name: "mileage", widget: "number", value_type: "int" }
+              - label: "Fuel type"
+                name: "fuelType"
+                widget: "select"
+                options: ["Gasoline", "Diesel", "Hybrid", "Electric"]
+                default: "Gasoline"
+              - label: "Transmission"
+                name: "transmission"
+                widget: "select"
+                options: ["Automatic", "Manual"]
+                default: "Automatic"
+              - { label: "Vehicle photo", name: "image", widget: "image" }
+              - { label: "Description (2-3 sentences)", name: "description", widget: "text" }
+              - label: "Status"
+                name: "status"
+                widget: "select"
+                options: ["available", "sold"]
+                default: "available"

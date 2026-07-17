@@ -1,0 +1,82 @@
+{
+  "vehicles": [
+    {
+      "id": "1",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2015,
+      "price": 8900,
+      "mileage": 78000,
+      "fuelType": "Gasoline",
+      "transmission": "Automatic",
+      "image": "https://images.unsplash.com/photo-1590362891991-f776e747a588?w=800&q=80",
+      "description": "Reliable, fuel-efficient, up to date on maintenance. A great first car or daily driver.",
+      "status": "available"
+    },
+    {
+      "id": "2",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2016,
+      "price": 9500,
+      "mileage": 65000,
+      "fuelType": "Gasoline",
+      "transmission": "Automatic",
+      "image": "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?w=800&q=80",
+      "description": "Excellent gas mileage, clean interior, full maintenance records.",
+      "status": "available"
+    },
+    {
+      "id": "3",
+      "make": "Ford",
+      "model": "Focus",
+      "year": 2014,
+      "price": 6900,
+      "mileage": 92000,
+      "fuelType": "Gasoline",
+      "transmission": "Manual",
+      "image": "https://images.unsplash.com/photo-1541348263662-e068662d82af?w=800&q=80",
+      "description": "Small budget, big reliability. Ideal for a first-time buyer.",
+      "status": "available"
+    },
+    {
+      "id": "4",
+      "make": "Nissan",
+      "model": "Sentra",
+      "year": 2017,
+      "price": 9900,
+      "mileage": 58000,
+      "fuelType": "Gasoline",
+      "transmission": "Automatic",
+      "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80",
+      "description": "Low mileage, air conditioning, backup camera.",
+      "status": "available"
+    },
+    {
+      "id": "5",
+      "make": "Chevrolet",
+      "model": "Cruze",
+      "year": 2015,
+      "price": 7500,
+      "mileage": 84000,
+      "fuelType": "Gasoline",
+      "transmission": "Automatic",
+      "image": "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=800&q=80",
+      "description": "Comfortable and economical — great for city driving and road trips alike.",
+      "status": "available"
+    },
+    {
+      "id": "6",
+      "make": "Hyundai",
+      "model": "Elantra",
+      "year": 2016,
+      "price": 8200,
+      "mileage": 71000,
+      "fuelType": "Gasoline",
+      "transmission": "Automatic",
+      "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800&q=80",
+      "description": "Remaining factory warranty, very low fuel consumption.",
+      "status": "available"
+    }
+  ]
+}
